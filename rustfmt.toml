@@ -1,0 +1,57 @@
+# rustfmt configuration for server-axum
+
+# Edition
+edition = "2021"
+
+# Line width
+max_width = 100
+
+# Indentation
+indent_style = "Block"
+tab_spaces = 4
+hard_tabs = false
+
+# Braces
+brace_style = "SameLineWhere"
+control_brace_style = "SameLineWhere"
+struct_lit_single_line = true
+fn_single_line = true
+where_single_line = true
+match_block_trailing_comma = true
+use_field_init_shorthand = true
+use_try_shorthand = true
+
+# Imports
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+reorder_imports = true
+imports_indent = "Block"
+
+# Formatting
+normalize_doc_attributes = true
+format_code_in_doc_comments = true
+format_strings = true
+merge_derives = true
+newline_style = "Unix"
+trim_match_arms = true
+
+# Blank lines
+blank_lines_upper_bound = 1
+blank_lines_lower_bound = 0
+
+# Function signatures
+fn_params_layout = "Tall"
+fn_return_indent = "Block"
+
+# Match arms
+match_arm_leading_pipes = "Never"
+
+# Comments
+comment_width = 80
+normalize_comments = true
+
+# Attributes
+attribute_position = "Left"
+
+# Force explicit types in certain cases
+force_explicit_abi = false

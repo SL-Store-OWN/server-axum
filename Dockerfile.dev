@@ -1,0 +1,34 @@
+# Development stage with hot reload
+FROM rust:1.78-slim-bookworm AS dev
+
+# Install system dependencies + cargo-watch
+RUN apt-get update && apt-get install -y \
+    pkg-config \
+    libssl-dev \
+    libpq-dev \
+    protobuf-compiler \
+    clang \
+    llvm \
+    cmake \
+    curl \
+    && rm -rf /var/lib/apt/lists/* \
+    && cargo install cargo-watch
+
+# Create app directory
+WORKDIR /app
+
+# Copy manifests first for caching
+COPY Cargo.toml Cargo.lock* ./
+
+# Pre-fetch dependencies
+RUN cargo fetch --locked
+
+# Copy source (will be overridden by volume mount in docker-compose)
+COPY src ./src
+COPY migrations ./migrations
+
+# Expose port
+EXPOSE 3000
+
+# Default command (overridden by docker-compose)
+CMD ["cargo", "watch", "-x", "run"]
