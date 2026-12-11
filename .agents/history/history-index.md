@@ -1,0 +1,13 @@
+---
+name: History Index
+description: Index of all change history entries for server-axum
+updated: 2026-12-12
+---
+
+# History Index — server-axum
+
+## 2026
+
+### December
+
+- [2026-12-12-foundation-plan.md](2026/12/2026-12-12-foundation-plan.md) — Foundation plan for SL-Store-OWN backend
