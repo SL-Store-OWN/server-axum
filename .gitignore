@@ -1,0 +1,76 @@
+# Cargo
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Keys and secrets
+keys/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+*.so
+*.dll
+*.dylib
+
+# Test coverage
+coverage/
+*.profraw
+*.profdata
+
+# Benchmarks
+bench.txt
+
+# Agentic workspace (run state - never commit)
+.agents/plans/
+
+# Documentation
+docs/_build/
+wiki/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Docker
+.docker/
+
+# Profiling
+*.prof
+perf.data
+
+# Fuzz
+fuzz/artifacts/
+fuzz/corpus/
+
+# SQLx
+sqlx-data.json
+.sqlx/
+
+# Vergen (build info)
+vergen.toml
