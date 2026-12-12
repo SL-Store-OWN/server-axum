@@ -8,6 +8,7 @@ pub mod admin;
 pub mod owner;
 pub mod agents;
 pub mod health;
+pub mod settings;
 
 use axum::Router;
 use crate::AppState;
@@ -22,5 +23,6 @@ pub fn create_router(state: AppState) -> Router<AppState> {
         .nest("/admin", admin::create_router(state.clone()))
         .nest("/owner", owner::create_router(state.clone()))
         .nest("/agents", agents::create_router(state.clone()))
+        .nest("/settings", settings::create_router(state.clone()))
         .nest("/health", health::create_router(state))
 }

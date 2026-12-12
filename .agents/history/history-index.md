@@ -17,3 +17,4 @@ updated: 2026-12-12
 - [2026-12-12-agents-streaming-ws.md](2026/12/12-12-12-agents-streaming-ws.md) — AGENTS Streaming WebSocket
 - [2026-12-12-agents-work-continuation.md](2026/12/12-12-12-agents-work-continuation.md) — AGENTS Work Continuation
 - [2026-12-12-admin-owner-apis.md](2026/12/12-12-12-admin-owner-apis.md) — Admin/Owner APIs
+- [2026-12-12-settings-config.md](2026/12/2026-12-12-settings-config.md) — Settings & Config
