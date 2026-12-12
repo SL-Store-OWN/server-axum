@@ -14,6 +14,7 @@ pub mod rate_limits;
 pub mod login_attempts;
 pub mod platform_settings;
 pub mod env_config;
+pub mod sessions;
 
 pub use users::UserRepository;
 pub use items::ItemRepository;
@@ -29,3 +30,4 @@ pub use rate_limits::RateLimitRepository;
 pub use login_attempts::LoginAttemptRepository;
 pub use platform_settings::PlatformSettingRepository;
 pub use env_config::EnvConfigRepository;
+pub use sessions::{SessionRepository, UserSession};
