@@ -20,29 +20,25 @@ updated: 2026-12-12
 | 9 | Security Hardening | feat/security-hardening | 2026-12-12 | done | agent |
 | 10-15 | AGENTS Module | feat/pqc-integration | 2026-12-12 | done | agent |
 | 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | done | agent |
-| 15 | AGENTS Work Continuation | feat/agents-work-continuation | 2026-12-12 | in_progress | agent |
+| 15 | AGENTS Work Continuation | feat/agents-work-continuation | 2026-12-12 | done | agent |
+| 16 | Admin/Owner APIs | feat/admin-owner-apis | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 15: AGENTS Work Continuation
-- **Branch**: feat/agents-work-continuation
-- **Scope**: Cross-provider serialization, PQC encryption, Redis storage, tool call tracking
+### Task 16: Admin/Owner APIs
+- **Branch**: feat/admin-owner-apis
+- **Scope**: Admin dashboard, user management, AI key management, analytics, owner console
 - **Started**: 2026-12-12
-- **Current Step**: WorkContinuationManager implemented with PQC encryption, Redis storage, tool call tracking
+- **Current Step**: Admin and owner API endpoints implemented
 - **Blockers**: None
 - **Next**: Commit and push branch, create PR
 
 ## Completed This Session
-- WorkContinuationManager with PQC encryption (ML-KEM-768 + AES-256-GCM)
-- Redis storage with TTL management
-- Pending tool call tracking (Pending, InProgress, Completed, Failed)
-- Cross-provider resume with model context update
-- Checkpoint system with timestamp, message index, token count
-- Integration with AgentsState, ProviderManager, KeyManager
-- Agent docs updated
+- Admin API: dashboard, user management, order management, item management, AI key management, analytics, platform settings
+- Owner API: platform health, danger zone, admin management, owner settings, system management, platform deletion
+- Role-based access control (admin vs owner)
 
 ## Upcoming
-- Task 16: Admin/Owner APIs — Platform settings, user mgmt, AI keys
 - Task 17: Settings & Config — Platform settings, env config
 - Task 18: Testing & Validation
 - Task 19: Release
