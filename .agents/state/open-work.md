@@ -19,28 +19,29 @@ updated: 2026-12-12
 | 8 | PQC Integration | feat/pqc-integration | 2026-12-12 | done | agent |
 | 9 | Security Hardening | feat/security-hardening | 2026-12-12 | done | agent |
 | 10-15 | AGENTS Module | feat/pqc-integration | 2026-12-12 | done | agent |
-| 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | in_progress | agent |
+| 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | done | agent |
+| 15 | AGENTS Work Continuation | feat/agents-work-continuation | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 14: AGENTS Streaming WebSocket
-- **Branch**: feat/agents-streaming-ws
-- **Scope**: WebSocket server, streaming, auth, connection management
+### Task 15: AGENTS Work Continuation
+- **Branch**: feat/agents-work-continuation
+- **Scope**: Cross-provider serialization, PQC encryption, Redis storage, tool call tracking
 - **Started**: 2026-12-12
-- **Current Step**: WebSocket connection, router, auth, API endpoints implemented
+- **Current Step**: WorkContinuationManager implemented with PQC encryption, Redis storage, tool call tracking
 - **Blockers**: None
 - **Next**: Commit and push branch, create PR
 
 ## Completed This Session
-- WebSocket connection handling with structured message protocol
-- WebSocket router with upgrade handling
-- WebSocket authentication (JWT from query/header/protocol)
-- AGENTS API: sessions, messages, streaming, tools endpoints
-- Main router integration for WebSocket endpoint
+- WorkContinuationManager with PQC encryption (ML-KEM-768 + AES-256-GCM)
+- Redis storage with TTL management
+- Pending tool call tracking (Pending, InProgress, Completed, Failed)
+- Cross-provider resume with model context update
+- Checkpoint system with timestamp, message index, token count
+- Integration with AgentsState, ProviderManager, KeyManager
 - Agent docs updated
 
 ## Upcoming
-- Task 15: AGENTS Work Continuation — Cross-provider serialization/resume
 - Task 16: Admin/Owner APIs — Platform settings, user mgmt, AI keys
 - Task 17: Settings & Config — Platform settings, env config
 - Task 18: Testing & Validation
