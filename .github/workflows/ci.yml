@@ -75,15 +75,18 @@ jobs:
         run: cargo install sqlx-cli --no-default-features --features postgres,rustls
       - name: Run migrations
         run: sqlx migrate run
-      - name: Run tests
-        run: cargo test --all-features -- --test-threads=4
+      - name: Run tests with JUnit XML output
+        run: |
+          mkdir -p target/test-results
+          cargo install cargo2junit
+          cargo test --all-features -- --test-threads=4 2>&1 | cargo2junit --output target/test-results/results.xml
       - name: Generate test report
         if: always()
         uses: dorny/test-reporter@v1
         with:
           name: Test Results
-          path: target/test-results/*.xml
-          reporter: junit
+          path: target/test-results/results.xml
+          reporter: rust
 
   # Build release binary
   build:
