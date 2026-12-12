@@ -79,7 +79,7 @@ jobs:
         with:
           name: Test Results
           path: target/test-results/*.xml
-          reporter: rust
+          reporter: junit
 
   # Build release binary
   build:
