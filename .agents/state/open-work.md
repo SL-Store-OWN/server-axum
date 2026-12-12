@@ -22,25 +22,26 @@ updated: 2026-12-12
 | 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | done | agent |
 | 15 | AGENTS Work Continuation | feat/agents-work-continuation | 2026-12-12 | done | agent |
 | 16 | Admin/Owner APIs | feat/admin-owner-apis | 2026-12-12 | done | agent |
-| 17 | Settings & Config | feat/settings-config | 2026-12-12 | in_progress | agent |
+| 17 | Settings & Config | feat/settings-config | 2026-12-12 | done | agent |
+| 18 | Testing & Validation | feat/testing-validation | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 17: Settings & Config
-- **Branch**: feat/settings-config
-- **Scope**: Platform settings API, environment config, public/secret separation, validation
+### Task 18: Testing & Validation
+- **Branch**: feat/testing-validation
+- **Scope**: Unit tests, integration tests, security tests, benchmarks
 - **Started**: 2026-12-12
-- **Current Step**: Settings API with public/secret separation, PQC encryption for sensitive values
+- **Current Step**: Created test infrastructure and test files
 - **Blockers**: None
 - **Next**: Commit and push branch, create PR
 
 ## Completed This Session
-- Settings API with public/secret separation
-- PQC encryption for sensitive values (ML-KEM-768 + AES-256-GCM)
-- Environment config management
-- Settings validation and defaults
-- Settings API endpoints (public, admin, owner)
+- Created test infrastructure (tests/, benches/ directories)
+- Added auth tests (password hashing, JWT, validation)
+- Added items tests (creation, status transitions, validation)
+- Added security tests (path traversal, input validation, rate limiting)
+- Added integration test templates
+- Added benchmarks for security functions
 
 ## Upcoming
-- Task 18: Testing & Validation — Unit, integration, security tests
-- Task 19: Release
+- Task 19: Release — Version, changelog, deploy

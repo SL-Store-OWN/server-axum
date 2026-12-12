@@ -1,0 +1,15 @@
+[package]
+name = "server-axum-tests"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sl-store-own = { path = ".." }
+tokio = { version = "1.38", features = ["full"] }
+uuid = { version = "1.7", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tempfile = "3.8"
+base64 = "0.21"
+tokio-test = "0.4"
