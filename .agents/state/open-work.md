@@ -12,25 +12,30 @@ updated: 2026-12-12
 |----|------|--------|---------|--------|----------|
 | 1 | Plan Record | plan/foundation | 2026-12-12 | done | agent |
 | 2 | Project Setup | feat/project-setup | 2026-12-12 | done | agent |
-| 3 | Database Foundation | feat/database-foundation | 2026-12-12 | in_progress | agent |
+| 3 | Database Foundation | feat/database-foundation | 2026-12-12 | done | agent |
+| 5 | Auth System | feat/auth-system | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 3: Database Foundation
-- **Branch**: feat/database-foundation
-- **Scope**: SQLx migrations, models, repositories
+### Task 5: Auth System
+- **Branch**: feat/auth-system
+- **Scope**: JWT, Argon2id, email verification, password reset, session management
 - **Started**: 2026-12-12
-- **Current Step**: Created 5 migration files, repository modules
+- **Current Step**: Implemented all auth endpoints, session management, email verification, password reset
 - **Blockers**: None
 - **Next**: Commit and push branch
 
 ## Completed This Session
-- Created 5 migration files (core_schema, ai_tables, agents_tables, security_tables, settings_tables)
-- Created all repository modules (13 repositories)
-- Created database models with SQLx compile-time checking
-- Created database pool with migration runner
+- Email verification with 24-hour tokens
+- Password reset with 1-hour tokens (prevents email enumeration)
+- Session management with device tracking, concurrent limits
+- Session listing and revocation endpoints
+- Refresh token rotation with session creation
+- Logout revokes session
+- Added user_sessions table migration
+- Created SessionRepository
 
 ## Upcoming
-- Task 4: Core Schema — Apply migrations, verify SQLx
-- Task 5: Auth System
-- Task 6: Items API
+- Task 6: Items API — CRUD, explore (pagination), search
+- Task 7: Orders API
+- Task 8: PQC Integration
