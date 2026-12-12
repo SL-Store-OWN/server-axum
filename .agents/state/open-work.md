@@ -16,25 +16,32 @@ updated: 2026-12-12
 | 5 | Auth System | feat/auth-system | 2026-12-12 | done | agent |
 | 6 | Items API | feat/items-api | 2026-12-12 | done | agent |
 | 7 | Orders API | feat/orders-api | 2026-12-12 | done | agent |
-| 8 | PQC Integration | feat/pqc-integration | 2026-12-12 | in_progress | agent |
+| 8 | PQC Integration | feat/pqc-integration | 2026-12-12 | done | agent |
 | 9 | Security Hardening | feat/security-hardening | 2026-12-12 | done | agent |
+| 10-15 | AGENTS Module | feat/pqc-integration | 2026-12-12 | done | agent |
+| 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 8/9: PQC Integration & Security Hardening
-- **Branch**: feat/pqc-integration (includes security hardening)
-- **Scope**: ML-KEM-768, ML-DSA-65, rate limiter, path traversal, input validation, audit logging, CI fixes
+### Task 14: AGENTS Streaming WebSocket
+- **Branch**: feat/agents-streaming-ws
+- **Scope**: WebSocket server, streaming, auth, connection management
 - **Started**: 2026-12-12
-- **Current Step**: Security hardening complete, CI fixes applied
+- **Current Step**: WebSocket connection, router, auth, API endpoints implemented
 - **Blockers**: None
-- **Next**: AGENTS Provider Manager
+- **Next**: Commit and push branch, create PR
 
 ## Completed This Session
-- Security hardening: rate limiter (token bucket + fixed window), path traversal protection, input validation/sanitization, audit logging with PQC encryption
-- Security middleware: rate limit headers, CSP/security headers, audit logging, CORS
-- CI fixes: SHA-256 checkout config, test reporter (cargo2junit + rust reporter)
+- WebSocket connection handling with structured message protocol
+- WebSocket router with upgrade handling
+- WebSocket authentication (JWT from query/header/protocol)
+- AGENTS API: sessions, messages, streaming, tools endpoints
+- Main router integration for WebSocket endpoint
+- Agent docs updated
 
 ## Upcoming
-- Task 10: AGENTS Provider Manager — Multi-provider abstraction, failover
-- Task 11: AGENTS Key Manager — Multi-key health checks
-- Task 12: AGENTS Tool Registry — Role-based tool access
+- Task 15: AGENTS Work Continuation — Cross-provider serialization/resume
+- Task 16: Admin/Owner APIs — Platform settings, user mgmt, AI keys
+- Task 17: Settings & Config — Platform settings, env config
+- Task 18: Testing & Validation
+- Task 19: Release

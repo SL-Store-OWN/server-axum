@@ -134,6 +134,8 @@ fn create_app(state: AppState) -> Router {
     Router::new()
         .route("/health", get(health_check))
         .nest("/api/v1", create_router(state.clone()))
+        // WebSocket endpoints
+        .route("/api/v1/agents/ws", get(websocket::router::ws_handler))
         .layer(middleware::from_fn_with_state(state.clone(), security::rate_limit_middleware))
         .layer(middleware::from_fn_with_state(state.clone(), security::audit_middleware))
         .layer(ServiceBuilder::new().layer(trace_layer).layer(cors))
