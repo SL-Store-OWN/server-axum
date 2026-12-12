@@ -21,24 +21,26 @@ updated: 2026-12-12
 | 10-15 | AGENTS Module | feat/pqc-integration | 2026-12-12 | done | agent |
 | 14 | AGENTS Streaming WebSocket | feat/agents-streaming-ws | 2026-12-12 | done | agent |
 | 15 | AGENTS Work Continuation | feat/agents-work-continuation | 2026-12-12 | done | agent |
-| 16 | Admin/Owner APIs | feat/admin-owner-apis | 2026-12-12 | in_progress | agent |
+| 16 | Admin/Owner APIs | feat/admin-owner-apis | 2026-12-12 | done | agent |
+| 17 | Settings & Config | feat/settings-config | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 16: Admin/Owner APIs
-- **Branch**: feat/admin-owner-apis
-- **Scope**: Admin dashboard, user management, AI key management, analytics, owner console
+### Task 17: Settings & Config
+- **Branch**: feat/settings-config
+- **Scope**: Platform settings API, environment config, public/secret separation, validation
 - **Started**: 2026-12-12
-- **Current Step**: Admin and owner API endpoints implemented
+- **Current Step**: Settings API with public/secret separation, PQC encryption for sensitive values
 - **Blockers**: None
 - **Next**: Commit and push branch, create PR
 
 ## Completed This Session
-- Admin API: dashboard, user management, order management, item management, AI key management, analytics, platform settings
-- Owner API: platform health, danger zone, admin management, owner settings, system management, platform deletion
-- Role-based access control (admin vs owner)
+- Settings API with public/secret separation
+- PQC encryption for sensitive values (ML-KEM-768 + AES-256-GCM)
+- Environment config management
+- Settings validation and defaults
+- Settings API endpoints (public, admin, owner)
 
 ## Upcoming
-- Task 17: Settings & Config — Platform settings, env config
-- Task 18: Testing & Validation
+- Task 18: Testing & Validation — Unit, integration, security tests
 - Task 19: Release
