@@ -8,7 +8,7 @@ use crate::db::repositories::{
 };
 use crate::agents::{
     ProviderManager, KeyManager, ToolRegistry,
-    SessionManager, MessageProcessor,
+    SessionManager, MessageProcessor, WorkContinuationManager,
 };
 use anyhow::Result;
 
@@ -21,6 +21,7 @@ pub struct AgentsState {
     pub tool_registry: Arc<ToolRegistry>,
     pub session_manager: Arc<SessionManager>,
     pub message_processor: Arc<MessageProcessor>,
+    pub work_continuation: Arc<WorkContinuationManager>,
 }
 
 impl AgentsState {
@@ -74,6 +75,14 @@ impl AgentsState {
             session_manager.clone(),
         ));
 
+        // Work Continuation Manager
+        let work_continuation = Arc::new(WorkContinuationManager::new(
+            provider_manager.pqc.clone(),
+            key_manager.clone(),
+            provider_manager.clone(),
+            &settings.redis_url,
+        )?);
+
         Ok(Self {
             settings,
             provider_manager,
@@ -81,6 +90,7 @@ impl AgentsState {
             tool_registry,
             session_manager,
             message_processor,
+            work_continuation,
         })
     }
 }

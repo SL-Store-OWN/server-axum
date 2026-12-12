@@ -10,3 +10,4 @@ pub mod work_continuation;
 pub mod state;
 
 pub use state::AgentsState;
+pub use work_continuation::{WorkContinuationManager, WorkContinuation, EncryptedContinuation};
