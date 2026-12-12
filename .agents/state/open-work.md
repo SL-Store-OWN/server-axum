@@ -10,25 +10,27 @@ updated: 2026-12-12
 
 | ID | Task | Branch | Started | Status | Assignee |
 |----|------|--------|---------|--------|----------|
-| 1 | Plan Record | plan/foundation | 2026-12-12 | in_progress | agent |
+| 1 | Plan Record | plan/foundation | 2026-12-12 | done | agent |
+| 2 | Project Setup | feat/project-setup | 2026-12-12 | done | agent |
+| 3 | Database Foundation | feat/database-foundation | 2026-12-12 | in_progress | agent |
 
 ## Details
 
-### Task 1: Plan Record
-- **Branch**: plan/foundation
-- **Scope**: Create history entry and open-work tracking
+### Task 3: Database Foundation
+- **Branch**: feat/database-foundation
+- **Scope**: SQLx migrations, models, repositories
 - **Started**: 2026-12-12
-- **Current Step**: Creating history entry and updating open-work.md
+- **Current Step**: Created 5 migration files, repository modules
 - **Blockers**: None
 - **Next**: Commit and push branch
 
 ## Completed This Session
-- Created working plan at `.agents/plans/tasks.md`
-- Bootstrapped `.agents/` directory structure
-- Created history index and first history entry
-- Created project-status.md
+- Created 5 migration files (core_schema, ai_tables, agents_tables, security_tables, settings_tables)
+- Created all repository modules (13 repositories)
+- Created database models with SQLx compile-time checking
+- Created database pool with migration runner
 
 ## Upcoming
-- Task 2: Project Setup (after Task 1 completes)
-- Task 3: Database Foundation
-- Task 4: Core Schema
+- Task 4: Core Schema — Apply migrations, verify SQLx
+- Task 5: Auth System
+- Task 6: Items API
