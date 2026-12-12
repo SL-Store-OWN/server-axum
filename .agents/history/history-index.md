@@ -13,3 +13,4 @@ updated: 2026-12-12
 - [2026-12-12-foundation-plan.md](2026/12/2026-12-12-foundation-plan.md) — Foundation plan for SL-Store-OWN backend
 - [2026-12-12-database-foundation.md](2026/12/2026-12-12-database-foundation.md) — Database foundation with migrations
 - [2026-12-12-auth-system.md](2026/12/2026-12-12-auth-system.md) — Complete authentication system
+- [2026-12-12-security-hardening.md](2026/12/2026-12-12-security-hardening.md) — Security hardening and CI fixes
